@@ -66,9 +66,17 @@
 * `recipe_id` references `recipes`
 * `author_id` references `users`
 * index on `recipe_id`
+* index on `[recipe_id, author_id], unique: true`
 
 ## `favorites`
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | `id`        | integer   | not null, primary key |
+| `recipe_id` | integer   | not null, indexed, foreign key |
+| `user_id`   | integer   | not null, indexed, foreign key |
+
+* `recipe_id` references `recipes`
+* `user_id` references `users`
+* index on `user_id`
+* index on `[recipe_id, user_id], unique: true`
