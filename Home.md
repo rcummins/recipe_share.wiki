@@ -4,7 +4,7 @@ Welcome to the Recipe Share wiki!
 
 # Recipe Share Design Documents
 
-### * MVP features list
-### * Database schema
-### * State shape
-### * Back end routes
+* ### [MVP feature list](./MVP-feature-list)
+* ### [Database schema](./Database-schema)
+* ### [State shape](./State-shape)
+* ### [Backend routes](./Backend-routes)
