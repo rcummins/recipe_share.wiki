@@ -23,7 +23,8 @@
       1: {
         id: 1,
         recipe_id: 1,
-        ingredient: " 1/2 cup butter"
+        item_number: 1,
+        ingredient: "1/2 cup butter"
       }
     },
     instructions: {
