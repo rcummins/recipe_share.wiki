@@ -9,6 +9,7 @@
 ### `users`
 
 * `POST /api/users` = sign up
+* `GET /api/users/:id` = returns the user's favorites and ratings
 
 ### `session`
 
@@ -17,11 +18,10 @@
 
 ### `recipes`
 
-* `GET /api/recipes` = returns recipes (sometimes filtered by author)
+* `GET /api/recipes` = returns all recipes and their ingredients, instructions, and authors
 * `POST /api/recipes` = create a recipe
-* `GET /api/recipes/:id` = show a recipe and its author, ingredients, instructions, ratings, and favorites
 * `PUT /api/recipes/:id` = update a recipe
-* `DELETE /api/recipe/:id` = destroy a recipe
+* `DELETE /api/recipes/:id` = destroy a recipe
 
 ### `ingredients`
 
@@ -39,6 +39,5 @@
 
 ### `favorites`
 
-* `GET /api/users/:id/favorites` = returns favorites
 * `POST /api/favorites` = create a favorite
 * `DELETE /api/favorites/:id` = destroy a favorite
