@@ -54,7 +54,7 @@
   errors: {
     sessionErrors: ["Username can't be blank", "Password can't be blank"],
     recipeErrors: ["Title can't be blank", "Servings can't be blank"],
-    ratingErrors: ["Taste rating can't be blank" "Effort rating can't be blank"]
+    ratingErrors: ["Taste rating can't be blank", "Effort rating can't be blank"]
   },
   session: {
     currentUser: {
