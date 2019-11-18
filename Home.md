@@ -1,6 +1,6 @@
 Welcome to the Recipe Share wiki!
 
-[Recipe Share live](https://renata-recipe-share.herokuapp.com/?utm_source=github&utm_medium=repo&utm_campaign=github)
+[Recipe Share live](https://renata-recipe-share.herokuapp.com/?utm_source=github&utm_medium=wiki&utm_campaign=github)
 
 # Recipe Share Design Documents
 
